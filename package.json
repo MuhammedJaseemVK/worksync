@@ -1,0 +1,8 @@
+{
+  "name": "worksync",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Real-time multi-tenant project and team management SaaS",
+  "scripts": {},
+  "packageManager": "pnpm@10.34.10"
+}
