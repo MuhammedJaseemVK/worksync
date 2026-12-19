@@ -1,0 +1,2 @@
+# WorkSync — Phase 5 API and event design
+REST + Socket.IO + BullMQ, PostgreSQL authority. This is a contract blueprint, not generated OpenAPI or implemented endpoints. Use release-specific DTOs, contract tests and Figma before feature coding. All paths below relative to /api/v1. UUID resource IDs in API; UI slug routes resolve via authorized lookup. This resolves earlier provisional slug API paths.

@@ -1,0 +1,2 @@
+# WorkSync — Phase 4 database design
+Implementation blueprint, not an executed migration. PostgreSQL + Prisma, modular monolith, UUIDv7, UTC timestamptz(3), DATE for deadlines. Prior approved requirements take precedence; this package consolidates them and completes remaining design choices. Read in numerical order. R1 identity, R2 organizations/invitations, R3 projects/tasks, R4 productivity, R5 collaboration, R6 administration, R7 hardening. Generate migrations incrementally, never db push in production. All constraints and queries require real PostgreSQL tests.
