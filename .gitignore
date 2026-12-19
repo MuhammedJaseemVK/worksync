@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Testing
+coverage/
+
+# Logs
+*.log
+
+# Cache
+.cache/
+.vite/
+*.tsbuildinfo
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
