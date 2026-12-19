@@ -1,0 +1,75 @@
+/* WorkSync design tokens
+ * Source: Figma — 01 Foundations
+ */
+
+:root {
+  /* Backgrounds */
+  --background: #fafafa;
+  --surface: #ffffff;
+  --subtle: #f4f4f5;
+
+  /* Text */
+  --foreground: #18181b;
+  --text-secondary: #71717a;
+
+  /* Actions */
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-foreground: #ffffff;
+
+  /* Status */
+  --success: #15803d;
+  --destructive: #dc2626;
+  --warning: #b45309;
+
+  /* Borders */
+  --border: #e4e4e7;
+
+  /* Layout */
+  --radius-small: 6px;
+  --radius-medium: 8px;
+  --radius-large: 12px;
+
+  /* Component semantic aliases */
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+
+  --secondary: var(--subtle);
+  --secondary-foreground: var(--foreground);
+
+  --muted: var(--subtle);
+  --muted-foreground: var(--text-secondary);
+
+  --accent: var(--subtle);
+  --accent-foreground: var(--foreground);
+
+  /* Proposed accessible component mappings */
+  --input: var(--text-secondary);
+  --ring: var(--primary);
+
+  --radius: var(--radius-medium);
+}
+
+.dark {
+  /* Backgrounds */
+  --background: #09090b;
+  --surface: #18181b;
+  --subtle: #27272a;
+
+  /* Text */
+  --foreground: #fafafa;
+  --text-secondary: #a1a1aa;
+
+  /* Actions */
+  --primary: #818cf8;
+  --primary-hover: #a5b4fc;
+  --primary-foreground: #09090b;
+
+  /* Status */
+  --success: #4ade80;
+  --destructive: #f87171;
+  --warning: #fbbf24;
+
+  /* Borders */
+  --border: #3f3f46;
+}
