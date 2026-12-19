@@ -1,61 +1,73 @@
-@import "tailwindcss";
-@import "./tokens.css";
+:root {
+  color-scheme: light;
 
-@custom-variant dark (&:where(.dark, .dark *));
-
-@theme inline {
   /* Backgrounds */
-  --color-background: var(--background);
-  --color-surface: var(--surface);
-  --color-subtle: var(--subtle);
+  --background: #fafafa;
+  --surface: #ffffff;
+  --subtle: #f4f4f5;
 
   /* Text */
-  --color-foreground: var(--foreground);
-  --color-text-secondary: var(--text-secondary);
+  --foreground: #18181b;
+  --text-secondary: #52525b;
 
-  /* Card */
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-
-  /* Primary actions */
-  --color-primary: var(--primary);
-  --color-primary-hover: var(--primary-hover);
-  --color-primary-foreground: var(--primary-foreground);
-
-  /* Secondary actions */
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-
-  /* Muted */
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-
-  /* Accent */
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
+  /* Actions */
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-foreground: #ffffff;
 
   /* Status */
-  --color-success: var(--success);
-  --color-destructive: var(--destructive);
-  --color-warning: var(--warning);
+  --success: #15803d;
+  --destructive: #dc2626;
+  --warning: #b45309;
 
   /* Borders and focus */
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
+  --border: #e4e4e7;
+  --input: #71717a;
+  --ring: var(--primary);
 
   /* Border radius */
-  --radius-sm: var(--radius-small);
-  --radius-md: var(--radius-medium);
-  --radius-lg: var(--radius-large);
+  --radius-small: 6px;
+  --radius-medium: 8px;
+  --radius-large: 12px;
+  --radius: var(--radius-medium);
+
+  /* Component aliases */
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+
+  --secondary: var(--subtle);
+  --secondary-foreground: var(--foreground);
+
+  --muted: var(--subtle);
+  --muted-foreground: var(--text-secondary);
+
+  --accent: var(--subtle);
+  --accent-foreground: var(--foreground);
 }
 
-@layer base {
-  * {
-    @apply border-border;
-  }
+.dark {
+  color-scheme: dark;
 
-  body {
-    @apply bg-background text-foreground;
-  }
+  /* Backgrounds */
+  --background: #09090b;
+  --surface: #18181b;
+  --subtle: #27272a;
+
+  /* Text */
+  --foreground: #fafafa;
+  --text-secondary: #a1a1aa;
+
+  /* Actions */
+  --primary: #818cf8;
+  --primary-hover: #a5b4fc;
+  --primary-foreground: #09090b;
+
+  /* Status */
+  --success: #4ade80;
+  --destructive: #f87171;
+  --warning: #fbbf24;
+
+  /* Borders */
+  --border: #3f3f46;
+  --input: #a1a1aa;
 }

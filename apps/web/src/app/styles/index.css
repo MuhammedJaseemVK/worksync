@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 @import "./tokens.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
@@ -48,6 +50,9 @@
   --radius-sm: var(--radius-small);
   --radius-md: var(--radius-medium);
   --radius-lg: var(--radius-large);
+
+  /* Temporary heading font mapping */
+  --font-heading: var(--font-sans);
 }
 
 @layer base {
