@@ -1,75 +1,61 @@
-/* WorkSync design tokens
- * Source: Figma — 01 Foundations
- */
+@import "tailwindcss";
+@import "./tokens.css";
 
-:root {
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
   /* Backgrounds */
-  --background: #fafafa;
-  --surface: #ffffff;
-  --subtle: #f4f4f5;
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-subtle: var(--subtle);
 
   /* Text */
-  --foreground: #18181b;
-  --text-secondary: #71717a;
+  --color-foreground: var(--foreground);
+  --color-text-secondary: var(--text-secondary);
 
-  /* Actions */
-  --primary: #4f46e5;
-  --primary-hover: #4338ca;
-  --primary-foreground: #ffffff;
+  /* Card */
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  /* Primary actions */
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+
+  /* Secondary actions */
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  /* Muted */
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  /* Accent */
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
 
   /* Status */
-  --success: #15803d;
-  --destructive: #dc2626;
-  --warning: #b45309;
+  --color-success: var(--success);
+  --color-destructive: var(--destructive);
+  --color-warning: var(--warning);
 
-  /* Borders */
-  --border: #e4e4e7;
+  /* Borders and focus */
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
 
-  /* Layout */
-  --radius-small: 6px;
-  --radius-medium: 8px;
-  --radius-large: 12px;
-
-  /* Component semantic aliases */
-  --card: var(--surface);
-  --card-foreground: var(--foreground);
-
-  --secondary: var(--subtle);
-  --secondary-foreground: var(--foreground);
-
-  --muted: var(--subtle);
-  --muted-foreground: var(--text-secondary);
-
-  --accent: var(--subtle);
-  --accent-foreground: var(--foreground);
-
-  /* Proposed accessible component mappings */
-  --input: var(--text-secondary);
-  --ring: var(--primary);
-
-  --radius: var(--radius-medium);
+  /* Border radius */
+  --radius-sm: var(--radius-small);
+  --radius-md: var(--radius-medium);
+  --radius-lg: var(--radius-large);
 }
 
-.dark {
-  /* Backgrounds */
-  --background: #09090b;
-  --surface: #18181b;
-  --subtle: #27272a;
+@layer base {
+  * {
+    @apply border-border;
+  }
 
-  /* Text */
-  --foreground: #fafafa;
-  --text-secondary: #a1a1aa;
-
-  /* Actions */
-  --primary: #818cf8;
-  --primary-hover: #a5b4fc;
-  --primary-foreground: #09090b;
-
-  /* Status */
-  --success: #4ade80;
-  --destructive: #f87171;
-  --warning: #fbbf24;
-
-  /* Borders */
-  --border: #3f3f46;
+  body {
+    @apply bg-background text-foreground;
+  }
 }

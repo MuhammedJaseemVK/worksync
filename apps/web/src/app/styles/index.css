@@ -4,36 +4,47 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
+  /* Backgrounds */
   --color-background: var(--background);
-  --color-foreground: var(--foreground);
-
   --color-surface: var(--surface);
   --color-subtle: var(--subtle);
 
+  /* Text */
+  --color-foreground: var(--foreground);
+  --color-text-secondary: var(--text-secondary);
+
+  /* Card */
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
 
+  /* Primary actions */
   --color-primary: var(--primary);
   --color-primary-hover: var(--primary-hover);
   --color-primary-foreground: var(--primary-foreground);
 
+  /* Secondary actions */
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
 
+  /* Muted */
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
 
+  /* Accent */
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
 
+  /* Status */
   --color-success: var(--success);
   --color-destructive: var(--destructive);
   --color-warning: var(--warning);
 
+  /* Borders and focus */
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
 
+  /* Border radius */
   --radius-sm: var(--radius-small);
   --radius-md: var(--radius-medium);
   --radius-lg: var(--radius-large);
