@@ -1,0 +1,216 @@
+{
+  "variables": [
+    {
+      "id": "VariableID:2:36",
+      "name": "spacing/4",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "remote": false,
+      "key": "59b565324f674b6ae0c75b07a856ea1db5a746d4",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 4
+      }
+    },
+    {
+      "id": "VariableID:2:37",
+      "name": "spacing/8",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "remote": false,
+      "key": "4afe5513117d08a20a8066226382f225e0fb7fb5",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 8
+      }
+    },
+    {
+      "id": "VariableID:2:38",
+      "name": "spacing/12",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "remote": false,
+      "key": "cb5b53ecbd61d391401541a58a3262defe0c2f06",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 12
+      }
+    },
+    {
+      "id": "VariableID:2:39",
+      "name": "spacing/16",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "remote": false,
+      "key": "d984d0c7fa7c5af93e7c249f49e8c9ca7fc26f16",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 16
+      }
+    },
+    {
+      "id": "VariableID:2:40",
+      "name": "spacing/20",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "remote": false,
+      "key": "d22ebdb28f755a832f0545facbba3fb209033d48",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 20
+      }
+    },
+    {
+      "id": "VariableID:2:41",
+      "name": "spacing/24",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "remote": false,
+      "key": "7fa835ff8d411071a681ec05b031a9f8459bf181",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 24
+      }
+    },
+    {
+      "id": "VariableID:2:42",
+      "name": "spacing/32",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "remote": false,
+      "key": "ddc49f514737012d0ad502b38eb7ee9848ecbfbb",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 32
+      }
+    },
+    {
+      "id": "VariableID:2:43",
+      "name": "spacing/40",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "remote": false,
+      "key": "22ac06421dca1cf7dc9fab8cff16ad6fdc3cb1f1",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 40
+      }
+    },
+    {
+      "id": "VariableID:2:44",
+      "name": "spacing/48",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "remote": false,
+      "key": "f27175f62d65397616114480b419f056ad9f4fc8",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 48
+      }
+    },
+    {
+      "id": "VariableID:2:45",
+      "name": "spacing/64",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "GAP"
+      ],
+      "remote": false,
+      "key": "72e4a02a59c2e705d99257fe3ffcb9231f4cb186",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 64
+      }
+    },
+    {
+      "id": "VariableID:2:46",
+      "name": "radius/sm",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "remote": false,
+      "key": "27de9f3f38a9e1d18bcf39ce397534c947d0ae2b",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 6
+      }
+    },
+    {
+      "id": "VariableID:2:47",
+      "name": "radius/md",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "remote": false,
+      "key": "ea5626b8981e93cc7740135bea958275fbfefa7a",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 8
+      }
+    },
+    {
+      "id": "VariableID:2:48",
+      "name": "radius/lg",
+      "description": "",
+      "resolvedType": "FLOAT",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "remote": false,
+      "key": "e9fae6d337913e35cb100835652cbe3dec260fec",
+      "variableCollectionId": "VariableCollectionId:2:35",
+      "valuesByMode": {
+        "2:3": 12
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "VariableCollectionId:2:35",
+      "name": "WorkSync / Layout",
+      "remote": false,
+      "key": "5c75de2b40b295b850fdf87cf30e1aa59855ed3e",
+      "modes": [
+        {
+          "modeId": "2:3",
+          "name": "Default"
+        }
+      ],
+      "defaultModeId": "2:3"
+    }
+  ],
+  "exportedAt": "2026-12-19T08:58:43.618Z",
+  "pluginVersion": "1.0.0"
+}
