@@ -9,6 +9,7 @@
   /* Text */
   --foreground: #18181b;
   --text-secondary: #52525b;
+  --destructive-text: #991b1b;
 
   /* Actions */
   --primary: #4f46e5;
@@ -56,6 +57,7 @@
   /* Text */
   --foreground: #fafafa;
   --text-secondary: #a1a1aa;
+  --destructive-text: #fca5a5;
 
   /* Actions */
   --primary: #818cf8;

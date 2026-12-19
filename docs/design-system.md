@@ -78,3 +78,23 @@ The colour JSON files are corrected copies of the original 2026-12-19 exports. O
 - Keep the existing Vite plugin and path aliases unchanged.
 - From repository root run pnpm --filter @worksync/web typecheck, pnpm --filter @worksync/web lint, pnpm --filter @worksync/web build. Review the application in light/dark modes and confirm input borders and secondary text with browser DevTools using a real control.
 - Update this document's status when Figma, local implementation and verification are complete. Commit on feature/frontend-setup; merge the frontend PR at the end of Phase 7.3.
+
+### Destructive text accessibility
+
+Introduced a separate semantic token for destructive
+text displayed on tinted backgrounds.
+
+| Token | Light | Dark |
+|---|---|---|
+| --destructive-text | #991b1b | #fca5a5 |
+
+Reason:
+The original destructive Button had insufficient
+text contrast (3.97:1). The proposed light theme
+correction achieves 6.84:1 on the measured background.
+
+The existing --destructive token remains unchanged.
+
+Status:
+- Figma synchronization: pending
+- Rendered component verification: pending

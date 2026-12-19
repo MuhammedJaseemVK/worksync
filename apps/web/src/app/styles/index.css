@@ -14,6 +14,7 @@
   /* Text */
   --color-foreground: var(--foreground);
   --color-text-secondary: var(--text-secondary);
+  --color-destructive-text: var(--destructive-text);
 
   /* Card */
   --color-card: var(--card);
