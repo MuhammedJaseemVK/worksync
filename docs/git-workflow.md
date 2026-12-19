@@ -1,0 +1,2 @@
+# Git workflow
+main stable production; develop integration/staging; feature/*, fix/*, hotfix/*, docs/*. Feature branches from develop, PR to develop, release PR to main; hotfix from main and reconcile develop. Restrict direct/force pushes, require CI where supported; no second reviewer required for solo project. Conventional commits feat/fix/refactor/test/docs/ci/chore/perf. Semantic version tags, changelog, release notes. Proposed milestone v0.1.0 through v0.6.0 then v1.0.0. Initialize Git before database design to track docs; no repository initialized by this package.

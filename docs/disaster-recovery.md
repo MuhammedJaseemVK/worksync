@@ -1,0 +1,2 @@
+# Disaster recovery
+Proposed daily encrypted off-server PostgreSQL backups, 14-day retention, monthly isolated restore test, pre-destructive-migration verified backup. Proposed RPO24h/RTO4h subject to original NFR and recovery testing. Object storage durability/backup policy, Redis cache rebuild, durable PostgreSQL event recovery for jobs, retain recent release images and secure configuration. Restore is not normal application rollback; may lose newer writes. Reconcile deleted accounts and revoked access after restore. No backup or recovery test executed.

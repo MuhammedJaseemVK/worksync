@@ -1,0 +1,2 @@
+# Observability
+Approved progressive Pino structured logging, correlation IDs, Prometheus, Grafana, Sentry and selective OpenTelemetry. Separate security logs, business audit and operational logs. Redact credentials/tokens/private content. Health live/ready endpoints expose no sensitive detail. Monitor API errors/latency, dependencies and workers; thresholds, retention and exact instrumentation deferred pending original requirements and measurement. Original detailed 3.17 transcript not recovered.
