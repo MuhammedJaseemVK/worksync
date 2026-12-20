@@ -1,0 +1,75 @@
+:root {
+  color-scheme: light;
+
+  /* Backgrounds */
+  --background: #fafafa;
+  --surface: #ffffff;
+  --subtle: #f4f4f5;
+
+  /* Text */
+  --foreground: #18181b;
+  --text-secondary: #52525b;
+  --destructive-text: #991b1b;
+
+  /* Actions */
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-foreground: #ffffff;
+
+  /* Status */
+  --success: #15803d;
+  --destructive: #dc2626;
+  --warning: #b45309;
+
+  /* Borders and focus */
+  --border: #e4e4e7;
+  --input: #71717a;
+  --ring: var(--primary);
+
+  /* Border radius */
+  --radius-small: 6px;
+  --radius-medium: 8px;
+  --radius-large: 12px;
+  --radius: var(--radius-medium);
+
+  /* Component aliases */
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+
+  --secondary: var(--subtle);
+  --secondary-foreground: var(--foreground);
+
+  --muted: var(--subtle);
+  --muted-foreground: var(--text-secondary);
+
+  --accent: var(--subtle);
+  --accent-foreground: var(--foreground);
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Backgrounds */
+  --background: #09090b;
+  --surface: #18181b;
+  --subtle: #27272a;
+
+  /* Text */
+  --foreground: #fafafa;
+  --text-secondary: #a1a1aa;
+  --destructive-text: #fca5a5;
+
+  /* Actions */
+  --primary: #818cf8;
+  --primary-hover: #a5b4fc;
+  --primary-foreground: #09090b;
+
+  /* Status */
+  --success: #4ade80;
+  --destructive: #f87171;
+  --warning: #fbbf24;
+
+  /* Borders */
+  --border: #3f3f46;
+  --input: #a1a1aa;
+}

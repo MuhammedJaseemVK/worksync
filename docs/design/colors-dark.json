@@ -1,0 +1,299 @@
+{
+  "variables": [
+    {
+      "id": "VariableID:2:12",
+      "name": "color/bg/default",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "5cb5a85141d49a4d6e43652cccf729b219ca455d",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.03529411926865578,
+          "g": 0.03529411926865578,
+          "b": 0.04313725605607033,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:14",
+      "name": "color/bg/surface",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "869a12f525b5c26a7bc5700c61fecf29b57ebddd",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.0941176488995552,
+          "g": 0.0941176488995552,
+          "b": 0.10588235408067703,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:16",
+      "name": "color/bg/subtle",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "c9d327c8dd6382ced36a01f336819a2fca50288a",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.15294118225574493,
+          "g": 0.15294118225574493,
+          "b": 0.16470588743686676,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:18",
+      "name": "color/text/primary",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "2bbf7dcd1c4032e1c9e1777a1be47b41e3b02c08",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.9803921580314636,
+          "g": 0.9803921580314636,
+          "b": 0.9803921580314636,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:20",
+      "name": "color/text/secondary",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "3cb3b721c22e577e22f894800c4275a55c4f8628",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.6313725709915161,
+          "g": 0.6313725709915161,
+          "b": 0.6666666865348816,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:22",
+      "name": "color/border/default",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "remote": false,
+      "key": "9b2a5886c4ab8eba536e5c8a4947e31b6d6eb097",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.24705882370471954,
+          "g": 0.24705882370471954,
+          "b": 0.27450981736183167,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:14:24",
+      "name": "color/border/input",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "remote": false,
+      "key": "c6b8c86937c7609bb6b429911e82508b5bb24e2e",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.6313725709915161,
+          "g": 0.6313725709915161,
+          "b": 0.6666666865348816,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:24",
+      "name": "color/action/primary",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "f68417491192d3698e5db33987bd1992438427f9",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.5058823823928833,
+          "g": 0.5490196347236633,
+          "b": 0.9725490212440491,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:26",
+      "name": "color/action/primary-hover",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "709f1feed2c98da326874ba95b5df16786ca84f3",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.6470588445663452,
+          "g": 0.7058823704719543,
+          "b": 0.9882352948188782,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:28",
+      "name": "color/action/on-primary",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "2d67b6a3bc981e153a539df35fc4fb78b9d76f86",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.03529411926865578,
+          "g": 0.03529411926865578,
+          "b": 0.04313725605607033,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:30",
+      "name": "color/status/success",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "b5212d2b913095df0526daf05c062a5fadf114db",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.29019609093666077,
+          "g": 0.8705882430076599,
+          "b": 0.501960813999176,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:32",
+      "name": "color/status/danger",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "81b76e8b10b374536baba14c55a4399299fe1fe7",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.9725490212440491,
+          "g": 0.4431372582912445,
+          "b": 0.4431372582912445,
+          "a": 1
+        }
+      }
+    },
+    {
+      "id": "VariableID:2:34",
+      "name": "color/status/warning",
+      "description": "",
+      "resolvedType": "COLOR",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "remote": false,
+      "key": "fbfbdad8c051427074275f7d9c7d39c40df2ff1e",
+      "variableCollectionId": "VariableCollectionId:2:10",
+      "valuesByMode": {
+        "2:2": {
+          "r": 0.9843137264251709,
+          "g": 0.7490196228027344,
+          "b": 0.1411764770746231,
+          "a": 1
+        }
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "VariableCollectionId:2:10",
+      "name": "WorkSync / Colors — Dark",
+      "remote": false,
+      "key": "384499aeac9d46e1b0429d2627dfb65605c42e1d",
+      "modes": [
+        {
+          "modeId": "2:2",
+          "name": "Dark"
+        }
+      ],
+      "defaultModeId": "2:2"
+    }
+  ],
+  "exportedAt": "2026-12-19T08:58:35.627Z",
+  "pluginVersion": "1.0.0"
+}
