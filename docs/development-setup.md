@@ -177,3 +177,26 @@ The original development architecture remains unchanged.
 Exact Docker image versions, service configuration and infrastructure settings are selected incrementally during implementation and documented here.
 
 The original Docker design details were not fully recovered. Unresolved implementation decisions must be reviewed before introducing additional infrastructure.
+
+### Redis
+
+- Image: redis:7.4-alpine
+- Compose service: redis
+- Host address: 127.0.0.1
+- Host port: 6380
+- Container port: 6379
+- Named volume: worksync_redis_data
+- Data directory: /data
+- Persistence: AOF enabled
+- Eviction policy: noeviction
+- Authentication: password required
+- Health check: authenticated redis-cli PING
+
+Native Redis remains available on port 6379.
+
+Redis supports caching, atomic rate limiting and BullMQ
+background jobs. PostgreSQL remains authoritative.
+
+Cache TTLs, production memory limits, ACLs and potential
+separation of cache and queue instances will be
+evaluated during implementation.
